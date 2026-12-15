@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "categories": [
+    {
+      "id": "vpn",
+      "title": "VPN и прокси"
+    }
+  ],
+  "lists": [
+    {
+      "id": "vpn-clients",
+      "title": "VPN-клиенты",
+      "visibility": "public",
+      "source": "official",
+      "updatedAt": "2026-12-15",
+      "entries": [
+        {
+          "id": "vpn:ultrasurf",
+          "category": "vpn",
+          "name": "Ultrasurf",
+          "description": "",
+          "source_url": "https://www.dropbox.com/s/zsbsjok9vc3veyr/Ultrasurf.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://www.dropbox.com/s/zsbsjok9vc3veyr/Ultrasurf.apk",
+              "file_name": "Ultrasurf.apk",
+              "update": "pinned"
+            }
+          ]
+        },
+        {
+          "id": "vpn:windscribe",
+          "category": "vpn",
+          "name": "Windscribe",
+          "description": "",
+          "source_url": "https://www.dropbox.com/scl/fi/y3x08gnkb5alxmgtc0mqv/Windscribe.apk?rlkey=ej7snop6pasapsk1y1wojeiuf&dl=1",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://www.dropbox.com/scl/fi/y3x08gnkb5alxmgtc0mqv/Windscribe.apk?rlkey=ej7snop6pasapsk1y1wojeiuf&dl=1",
+              "file_name": "Windscribe.apk",
+              "update": "pinned"
+            }
+          ]
+        },
+        {
+          "id": "vpn:openvpn-connect",
+          "category": "vpn",
+          "name": "OpenVPN Connect",
+          "description": "",
+          "source_url": "https://www.dropbox.com/s/zu6e68iwn9bydaq/OpenVPNc.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://www.dropbox.com/s/zu6e68iwn9bydaq/OpenVPNc.apk",
+              "file_name": "OpenVPNc.apk",
+              "update": "pinned"
+            }
+          ]
+        },
+        {
+          "id": "vpn:outlinevpn",
+          "category": "vpn",
+          "name": "OutlineVPN",
+          "description": "",
+          "source_url": "https://s3.amazonaws.com/outline-releases/client/android/stable/Outline-Client.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://s3.amazonaws.com/outline-releases/client/android/stable/Outline-Client.apk",
+              "file_name": "Outline-Client.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:adguard-vpn",
+          "category": "vpn",
+          "name": "AdGuard VPN",
+          "description": "",
+          "source_url": "https://agrd.io/android_vpn_apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://agrd.io/android_vpn_apk",
+              "file_name": "AdguardVPN.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:shadowsocks",
+          "category": "vpn",
+          "name": "Shadowsocks",
+          "description": "",
+          "source_url": "https://www.dropbox.com/s/jel793qjlwrptyq/Shadowsocks.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://www.dropbox.com/s/jel793qjlwrptyq/Shadowsocks.apk",
+              "file_name": "Shadowsocks.apk",
+              "update": "latest"
+            },
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://api.github.com/repos/shadowsocks/shadowsocks-android/releases/latest",
+              "file_name": "",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:psiphon-vpn",
+          "category": "vpn",
+          "name": "Psiphon VPN",
+          "description": "",
+          "source_url": "https://psiphon.ca/PsiphonAndroid.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://psiphon.ca/PsiphonAndroid.apk",
+              "file_name": "PsiphonAndroid.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:proton-vpn",
+          "category": "vpn",
+          "name": "Proton VPN",
+          "description": "",
+          "source_url": "https://api.github.com/repos/ProtonVPN/android-app/releases/latest",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "github_release",
+              "url": "https://api.github.com/repos/ProtonVPN/android-app/releases/latest",
+              "file_name": "ProtonVPN.apk",
+              "asset_match": "release.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:free-vpn-planet",
+          "category": "vpn",
+          "name": "Free VPN Planet",
+          "description": "",
+          "source_url": "https://cdn.freevpnplanet.com/android/planetvpn.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://cdn.freevpnplanet.com/android/planetvpn.apk",
+              "file_name": "planetvpn.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:byebyedpi",
+          "category": "vpn",
+          "name": "ByeByeDPI",
+          "description": "",
+          "source_url": "https://api.github.com/repos/romanvht/ByeByeDPI/releases/latest",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "github_release",
+              "url": "https://api.github.com/repos/romanvht/ByeByeDPI/releases/latest",
+              "file_name": "ByeByeDPI.apk",
+              "asset_match": "universal",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:v2rayng-vpn",
+          "category": "vpn",
+          "name": "v2rayNG VPN",
+          "description": "",
+          "source_url": "https://api.github.com/repos/2dust/v2rayNG/releases/latest",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "github_release",
+              "url": "https://api.github.com/repos/2dust/v2rayNG/releases/latest",
+              "file_name": "v2rayNG.apk",
+              "asset_match": "arm64-v8a",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:v2raytun-vpn",
+          "category": "vpn",
+          "name": "v2rayTun VPN",
+          "description": "",
+          "source_url": "https://api.github.com/repos/DigneZzZ/v2raytun/releases/latest",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "github_release",
+              "url": "https://api.github.com/repos/DigneZzZ/v2raytun/releases/latest",
+              "file_name": "v2raytun.apk",
+              "asset_match": "universal",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:wireguard",
+          "category": "vpn",
+          "name": "Wireguard",
+          "description": "",
+          "source_url": "https://download.wireguard.com/android-client/com.wireguard.android.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://download.wireguard.com/android-client/com.wireguard.android.apk",
+              "file_name": "com.wireguard.android.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:kakadu-vpn",
+          "category": "vpn",
+          "name": "Kakadu VPN",
+          "description": "",
+          "source_url": "https://63693919-ba72-4a1a-b784-1d9da5c86017.selstorage.ru/kakadu.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://63693919-ba72-4a1a-b784-1d9da5c86017.selstorage.ru/kakadu.apk",
+              "file_name": "kakaduvpnand.apk",
+              "update": "pinned"
+            }
+          ]
+        },
+        {
+          "id": "vpn:happ-proxy",
+          "category": "vpn",
+          "name": "Happ Proxy",
+          "description": "",
+          "source_url": "https://github.com/Happ-proxy/happ-android/releases/latest/download/Happ.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://github.com/Happ-proxy/happ-android/releases/latest/download/Happ.apk",
+              "file_name": "Happ.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:karing",
+          "category": "vpn",
+          "name": "Karing",
+          "description": "",
+          "source_url": "https://api.github.com/repos/KaringX/karing/releases/latest",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "github_release",
+              "url": "https://api.github.com/repos/KaringX/karing/releases/latest",
+              "file_name": "Karing.apk",
+              "asset_match": "arm64-v8a.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:amnesia",
+          "category": "vpn",
+          "name": "Amnesia",
+          "description": "",
+          "source_url": "https://api.github.com/repos/amnezia-vpn/amnezia-client/releases/latest",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "github_release",
+              "url": "https://api.github.com/repos/amnezia-vpn/amnezia-client/releases/latest",
+              "file_name": "AmneziaVPN.apk",
+              "asset_match": "arm64-v8a.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:x-vpn",
+          "category": "vpn",
+          "name": "X-vpn",
+          "description": "",
+          "source_url": "https://xvpn.io/ru/download/vpn-andorid?isAutoDownload=true&os=android",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://xvpn.io/ru/download/vpn-andorid?isAutoDownload=true&os=android",
+              "file_name": "x-vpn.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:mullvad-vpn",
+          "category": "vpn",
+          "name": "Mullvad VPN",
+          "description": "",
+          "source_url": "https://mullvad.net/ru/download/app/apk/latest",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://mullvad.net/ru/download/app/apk/latest",
+              "file_name": "mullvad.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:hidemyname-vpn",
+          "category": "vpn",
+          "name": "Hidemyname VPN",
+          "description": "",
+          "source_url": "https://hide.mn/files/software/hidemyname_2.1.272se5.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://hide.mn/files/software/hidemyname_2.1.272se5.apk",
+              "file_name": "hidemyname_2.1.272se5.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:vpnly",
+          "category": "vpn",
+          "name": "VPNLY",
+          "description": "",
+          "source_url": "https://s3.amazonaws.com/static.vpnly.com/android/vpnly.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://s3.amazonaws.com/static.vpnly.com/android/vpnly.apk",
+              "file_name": "vpnly.apk",
+              "update": "latest"
+            }
+          ]
+        },
+        {
+          "id": "vpn:surfshark",
+          "category": "vpn",
+          "name": "SurfShark",
+          "description": "",
+          "source_url": "https://downloads.surfshark.com/android/Surfshark.apk",
+          "variants": [
+            {
+              "platform": "android",
+              "kind": "direct",
+              "url": "https://downloads.surfshark.com/android/Surfshark.apk",
+              "file_name": "Surfshark.apk",
+              "update": "latest"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
