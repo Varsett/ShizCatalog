@@ -1,0 +1,9 @@
+{
+  "format": "shizman-revoke",
+  "version": 1,
+  "alg": "Ed25519+AES-256-GCM",
+  "key_id": "v1",
+  "nonce": "6RF9b6SmxDidTFI5",
+  "ciphertext": "/iGJP1Pmgw+0ntOUycCP3gwom3aGMlNveRvkRjL5eAZw1sxNw9Ps68l5P2iqpvpWPqod8572XzU9N2kQU49E6b8=",
+  "signature": "tOcpsF2yi7sMtdmFVV7v8dWrvOnmkQqq/NyRoFRlRVZqKyoub4L4K+GjET24BhzBdQhDf1Y4l4dDLrUVP6KgAg=="
+}
