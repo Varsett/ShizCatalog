@@ -2,12 +2,16 @@
   "alg": "AES-256-GCM",
   "app": "ShizMan",
   "format": "shizman-catalog-key",
-  "key_id": "d7ca3f24a62c71c4",
+  "key_id": "52cc25a931365ffe",
   "version": 1,
   "wraps": {
+    "3e3257151f350319": {
+      "ciphertext": "tA1mBnL6hvCmT/AR6DaZpDDEx2qcathItWTu3kEeZZR4rPBjv+1CGS5SPhXfjbyu",
+      "nonce": "h/Nt0g0vLlmdI6RP"
+    },
     "f2b31b7a10325788": {
-      "ciphertext": "BFOPYuEk5x72TpiayuKhOwsse5/2lentWcXnyFWKvFQHHnT08s/Irk0QU0cEVOI/",
-      "nonce": "+35BHnvxCp/gLTxo"
+      "ciphertext": "PgnNFi1nlfO9Mpj3+simelPwBb/G9gNMJ1ObJweeGQ3GQz946iOUpnvNnpoZ651y",
+      "nonce": "vKukc21lAY22IYbO"
     }
   }
 }
